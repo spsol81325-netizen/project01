@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<title> 국방부 클론코딩</title>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<meta name='Title' content='대한민국 국방부'>
+<meta name='Subject' content='국방부 클론코딩'>
+<meta name='Keywords' content='대한민국, 국방부, 클론코딩'>
+<meta name='Author' content='jeehyun'>
+<meta name='Publisher' content='jeehyun'>
+<meta name='Description' content='대한민국 국방부 클론코딩 사이트입니다.'>
+<meta name='Author-Date' content='2025-11-24'>
+
+<!-- 접근성 텍스트(skip) 숨김 -->
+<style>#skip{overflow: hidden; position:absolute; width:0; height:0; line-height:0; text-indent:-9999px;}</style>
+
+<!-- 폰트어썸 -->
+<link rel='stylesheet' href='https://use.fontawesome.com/releases/v5.5.0/css/all.css'>
+<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css'>
+
+<!-- 구글폰트 아이콘 -->
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0' />
+
+<!-- CSS 리셋 -->
+<link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/reset-css@5.0.1/reset.min.css'>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<!-- 제이쿼리 3.7 CDN -->
+<script src='https://code.jquery.com/jquery-3.7.0.min.js' crossorigin='anonymous'></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+<!-- 로컬 CSS -->
+<link rel='stylesheet' href='./css/style.css'/>
+
+
+<!-- 로컬 js -->
+<script src='./js/script.js' defer></script>
+<script src='./js/slider.js' defer></script>
+<script src='./js/tabs.js' defer></script>
+
+</head>
+<body>
+<!-- 시각장애인 웹 접근성을 위한 skip _ 지우지않아도 됩니다. -->
+
+    <ul id='skip'>
+        <li><a href='#header'>헤더 바로가기</a></li>
+        <li><a href='#nav'>메뉴 바로가기</a></li>
+        <li><a href='#content'>내용 바로가기</a></li>
+        <li><a href='#footer'>하단 바로가기</a></li>
+    </ul>
+    <div id="wrap">
+        <header id="header">
+            <div class="header_until">
+                <div class="inner">
+                    <div class="header_util_left">
+                        <p><img src="./img/eg_logo.png" alt="태극기로고">이 누리집은 대한민국 공식 전자정부 누리집입니다.</p>
+                    </div>
+                    <div class="header_util_right">
+                        <ul class="header_util_nav">
+                            <li><a href="#">전체내용</a></li>
+                            <li><a href="#">누리집 안내 </a></li>
+                            <li><a href="#">ENGLISH</a></li>
+                            <li><a href="#">어린이</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="header_bottom">
+                <div class="inner">
+                    <div class="header_logo_search">
+                        <div class="logo_search">
+                            <h1><a href="#"><img src="./img/bg_logo3.png" alt="대한민국 국방부 로고"></a></h1>
+                            <div class="header_search">
+                                <form action="#">
+                                    <label for="qt">검색</label>
+                                    <input type="search" id="qt" class="search" title="검색어를 입력해주세요">
+                                    <input type="button" value="검색">
+                                </form>
+                            </div>
+                            <div class="trending">
+                                <h3>추천검색어</h3>
+                                <ul>
+                                    <li><a href="#">메일</a></li>
+                                    <li><a href="#">군경력증명서</a></li>
+                                    <li><a href="#">예비군</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="logo_img">
+                            <img src="./img/img_right_01.jpg" alt="태극기 이미지">
+                        </div>
+                    </div>
+                    <nav id="nav">
+                        <ul>
+                            <li><a href="#">정보공개</a>
+                                <div class="width100_bg">
+                                    <div class="inner">
+                                        <div class="leftTitle">
+                                            <h2>대한민국 국방부</h2>
+                                        </div>
+                                        <div class="subListWrap">
+                                            <ul>
+                                                <li><a href="#">정보공개제도</a></li>
+                                                <li><a href="#">사전 정보공표</a></li>
+                                                <li><a href="#">업무추진비</a></li>
+                                                <li><a href="#">정보목록</a></li>
+                                                <li><a href="#">정보공개 청구</a></li>
+                                            </ul>
+                                             <ul>
+                                                <li><a href="#">정책실명제</a></li>
+                                                <li><a href="#">업무분야별 자료</a></li>
+                                                <li><a href="#">재정정보공개</a></li>
+                                            </ul>
+                                             <ul>
+                                                <li><a href="#">국방 관련 국회 정보</a></li>
+                                                <li><a href="#">법령정보</a></li>
+                                                <li><a href="#">공공데이터개방</a></li>
+                                                <li><a href="#">정책연구</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="rightInfo">
+                                            <ul>
+                                                <li><a href="#">정보공개 청구</a></li>
+                                                <li><a href="#">공공데이터 개방</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li><a href="#">민원&middot;국민참여</a>
+                                <div class="width100_bg">
+                                    <div class="inner">
+                                        <div class="leftTitle">
+                                            <h2>대한민국 국방부</h2>
+                                        </div>
+                                        <div class="subListWrap">
+                                            <ul>
+                                                <li><a href="#">민원안내</a></li>
+                                                <li><a href="#">민원신청</a></li>
+                                                <li><a href="#">나의 민원 검색</a></li>
+                                                <li><a href="#">청탁금지법 신고 안내</a></li>
+                                                <li><a href="#">청렴포털_부패공익신고</a></li>
+                                                <li><a href="#">국방신고센터</a></li>
+                                                <li><a href="#">보조금 부정수급 신고센터</a></li>
+                                                <li><a href="#">갑질신고센터</a></li>
+                                            </ul>
+                                             <ul>
+                                                <li><a href="#">청렴옴부즈만</a></li>
+                                                <li><a href="#">익명신고</a></li>
+                                                <li><a href="#">친철불친절 신고센터</a></li>
+                                                <li><a href="#">제안</a></li>
+                                                <li><a href="#">정책참여</a></li>
+                                                <li><a href="#">규제개혁</a></li>
+                                            </ul>
+                                             <ul>
+                                                <li><a href="#">국방정책, 나도 한마디</a></li>
+                                                <li><a href="#">고마워요, 우리 국군</a></li>
+                                                <li><a href="#">한 번에 정보찾기</a></li>
+                                                <li><a href="#">적극행정</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="rightInfo">
+                                            <ul>
+                                                <li><a href="#">전자민원&middot;제안신청</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li><a href="#">국방소식</a>
+                                <div class="width100_bg">
+                                    <div class="inner">
+                                        <div class="leftTitle">
+                                            <h2>대한민국 국방부</h2>
+                                        </div>
+                                        <div class="subListWrap">
+                                            <ul>
+                                                <li><a href="#">알림</a></li>
+                                                <li><a href="#">국방뉴스</a></li>
+                                            </ul>
+                                             <ul>
+                                                <li><a href="#">보도자료</a></li>
+                                                <li><a href="#">언론보도 바로가기</a></li>
+                                            </ul>
+                                             <ul>
+                                                <li><a href="#">국방콘텐츠</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="rightInfo">
+                                            <ul>
+                                                <li><a href="#">보도자료</a></li>
+                                                <li><a href="#">정책브리핑</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li><a href="#">국방정책</a>
+                                <div class="width100_bg">
+                                    <div class="inner">
+                                        <div class="leftTitle">
+                                            <h2>대한민국 국방부</h2>
+                                        </div>
+                                        <div class="subListWrap">
+                                            <ul>
+                                                <li><a href="#">국정과제</a></li>
+                                                <li><a href="#">6대 국방운영중점</a></li>
+                                                <li><a href="#">국방혁신 40</a></li>
+                                                <li><a href="#">국방예산</a></li>
+                                                <li><a href="#">국방경영혁신</a></li>
+                                            </ul>
+                                             <ul>
+                                                <li><a href="#">한미 안보협력</a></li>
+                                                <li><a href="#">국방외교 협력</a></li>
+                                                <li><a href="#">세계 속의 한국군</a></li>
+                                                <li><a href="#">군법무관 선발</a></li>
+                                                <li><a href="#">병역제도</a></li>
+                                                <li><a href="#">동원/예비군</a></li>
+                                            </ul>
+                                             <ul>
+                                                <li><a href="#">장병복지증진</a></li>
+                                                <li><a href="#">국방전력발전업무</a></li>
+                                                <li><a href="#">전력지원체계</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="rightInfo">
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li><a href="#">국방부 소개</a>
+                                <div class="width100_bg">
+                                    <div class="inner">
+                                        <div class="leftTitle">
+                                            <h2>대한민국 국방부</h2>
+                                        </div>
+                                        <div class="subListWrap">
+                                            <ul>
+                                                <li><a href="#">국방부 소개</a></li>
+                                                <li><a href="#">장관</a></li>
+                                            </ul>
+                                             <ul>
+                                                <li><a href="#">차관</a></li>
+                                                <li><a href="#">조직 및 직원 안내</a></li>
+                                            </ul>
+                                             <ul>
+                                                <li><a href="#">관련기관 누리집</a></li>
+                                                <li><a href="#">찾아오시는 길</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="rightInfo">
+                                            <ul>
+                                                <li><a href="#">조직도</a></li>
+                                                <li><a href="#">찾아오시는길</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+        <section class="main_box_visual">
+            <div class="inner">
+                <div class="sliderWrap">
+                    <ul>
+                        <li class="active"><a href="#"><img src="./img/egovtemp_202511070130223350.png" alt="1"></a></li>
+                        <li><a href="#"><img src="./img/egovtemp_202511070132202540.png" alt="2"></a></li>
+                        <li><a href="#"><img src="./img/egovtemp_202511070149559930.png" alt="3"></a></li>
+                    </ul>
+                </div>
+                <div class="tabWrap">
+                    <div class="tapContents">
+                        <ul>
+                            <li class="active">
+                                <a href="#">
+                                    <h3>아세안 확대 국방장관회의 계
+                                        기 <br> 한-호주 국방장관회담 개최
+                                    </h3>
+                                    <p>
+                                        안규백 국방부 장관은 11월 1일(토) 오후 말레이시아에서 개최된 2025 아세안확대국방장관회의 참석 계기 리차드 말즈(Ric...
+                                    </p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <h3>아세안 확대 국방장관회의 계
+                                        기 <br> 한-태국 양자회담 개최
+                                    </h3>
+                                    <p>
+                                        안규백 국방부장관은 11월 1일 개최된 제12차 아세안 확대 국방장관회의(ADMM-Plus) 참석 계기에 태국의 나타폰 낙파닛...
+                                    </p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <h3>아세안 확대 국방장관회의 계
+                                        기 <br> 한-말레시아 양자회담 개최
+                                    </h3>
+                                    <p>
+                                        안규백 국방부장관은 11월 1일 개최된 제12차 아세안 확대 국방장관회의(ADMM-Plus) 참석을 계기로 아세안 의장국인 말...
+                                    </p>
+                                </a>
+                            </li>
+                        </ul>
+
+                    </div>
+                    <div class="moreWrap"><img src="./img/btn_new_more.png" alt="moreBtn"></div>
+                    <div class="tabs">
+                        <ul>
+                            <li><a href="#" class="active">아세안 확대 국방장관회의 계기 한-호주 국방장...</a></li>
+                            <li><a href="#">아세안 확대 국방장관회의 계기 한-태국 양자회...</a></li>
+                            <li><a href="#">아세안 확대 국방장관회의 계기 한-말레이시아 ...</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="controlsWrap">
+                    <button class="prev"></button>
+                    <button class="play stop"></button>
+                    <button class="next"></button>
+                </div>
+            </div>
+        </section>
+        <section class="bn_wrap_rolling">
+            <ul>
+                <li>
+                    <a href="#"></a>
+                    <span>비정규군 보상위원회</span>
+                </li>
+                <li>
+                    <a href="#"></a>
+                    <span>민원신청</span>
+                </li>
+                <li>
+                    <a href="#"></a>
+                    <span>산전정보공표</span>
+                </li>
+                <li>
+                    <a href="#"></a>
+                    <span>신원조사서류제출</span>
+                </li>
+                <li>
+                    <a href="#"></a>
+                    <span>국방신고센터</span>
+                </li>
+                <li>
+                    <a href="#"></a>
+                    <span>조직 및 업무안내</span>
+                </li>
+                <li>
+                    <a href="#"></a>
+                    <span>업무분야별자료</span>
+                </li>
+                <li>
+                    <a href="#"></a>
+                    <span>법령정보</span>
+                </li>
+                <li>
+                    <a href="#"></a>
+                    <span>국방백서</span>
+                </li>
+                <li>
+                    <a href="#"></a>
+                    <span>국방통계</span>
+                </li>
+            </ul>
+        </section>
+        <section class="box_wrap_latest">
+            <div class="inner">
+                <div class="box_container box_container1">
+                    <div class="plusBox"><img src="./img/btn_more.gif" alt="plus"></div>
+                    <article class="group_latest01">
+                        <h3 class="tap_news01">
+                            <a href="#" title="보도자료 탭펼치기" class="current bg_green">보도자료</a>
+                            <strong class="icon_tail icon_green"></strong>
+                        </h3>
+                        <div class="box_desk">
+                            <div class="box_news">
+                                <h4>국방부장관, 스웨덴 및 노르웨이 방문</h4>
+                                <p class="date">2025-11-25</p>
+                                <p class="summary">    
+                              □ 안규백 국방부장관은 현지시각 11월 26일부터 11월 29일까지 북유럽 지역 전통적 우방국인 스웨덴과 노르웨이를...
+                                </p>
+                            </div>
+                        </div>
+                        <h3 class="tap_news02">
+                            <a href="#" title="보도자료 탭펼치기" >언론보도 바로보기</a>
+                            <strong class="icon_tail"></strong>
+                        </h3>
+                        <div class="box_desk hidden">
+                            <div class="box_news">
+                                <h4>[보도정정] "계엄버스 장성 영전" 보도에 대한....</h4>
+                                <p class="date">2025-10-24</p>
+                                <p class="summary">    
+                              보도 매체 JTBC ( 25.10.23.)□ 계엄버스 탄 장성 14명, 자리 지켰다 심지어 영전 ㅇ 12 3 비상계엄 당시 육군본부에.....
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="list_news green">
+                        <ul>
+                            <li class="first"><h5><a href="#" title="해당 글로 페이지 이동">제4회 국방 인공지능(AI) 경진대회 시상식 ....</a></h5></li>
+                            <li class="last"><h5><a href="#" title="해당 글로 페이지 이동">국방부장관, 케빈 킴 주한미국대사대리 접견</a></h5></li>
+                        </ul>
+                        <ul class="hidden">
+                            <li class="first"><h5><a href="#" title="해당 글로 페이지 이동">[보도정정] 백마고지 유해발굴 관련 보도에 대한 국방부 입장</a></h5></li>
+                            <li class="last"><h5><a href="#" title="해당 글로 페이지 이동">[보도설명] 중국산 부품 드론 1만여 대 군부대 투입 보도 관련 국</a></h5></li>
+                            
+                        </ul>
+                    </div>
+                </div>
+                <div class="box_container box_container2">
+                    <div class="plusBox"><img src="./img/btn_more.gif" alt="plus"></div>
+                    <article class="group_latest01">
+                        <h3 class="tap_news01">
+                            <a href="#" title="공지사항 탭펼치기" class="current bg_blue">공지사항</a>
+                            <strong class="icon_tail icon_blue"></strong>
+                        </h3>
+                        <div class="box_desk">
+                            <div class="box_news">
+                                <h4>'26년 육군 단기 상비예비군 1차 수시모집 및 ...'</h4>
+                                <p class="date">2025-11-24</p>
+                                <p class="summary">    
+                              ㅇ 모집기간 : ’25. 11. 24.(월) ~‘25. 12. 14.(일) * 합격자발표 :’26. 1. 23.(금.....
+                                </p>
+                            </div>
+                        </div>
+                        <h3 class="tap_news02">
+                            <a href="#" title="입찰 탭펼치기" >입찰</a>
+                            <strong class="icon_tail"></strong>
+                        </h3>
+                        <div class="box_desk hidden">
+                            <div class="box_news">
+                                <h4>[국방대학교] 식자재 납품업체 모집 공고(수정)</h4>
+                                <p class="date">2025-11-26</p>
+                                <p class="summary">    
+                              ㅇ입찰사항 가. 건명 : 식자재 납품 나. 납품장소 : 국방대학교 교직원 식당(1개소) 다. 계약기간 : '26. 1. .....
+                                </p>
+                            </div>
+                        </div>
+                        <h3 class="tap_news03">
+                            <a href="#" title="입찰 탭펼치기" >채용</a>
+                            <strong class="icon_tail"></strong>
+                        </h3>
+                        <div class="box_desk hidden">
+                            <div class="box_news">
+                                <h4>합동군사대학교 예비역 합동교리연구원 채용 공고</h4>
+                                <p class="date">2025-11-27</p>
+                                <p class="summary">    
+                              ※ 기타 자세한 사항은 붙임 공고문 참조하시기 바랍니다. 문의처 : 합동군사대학교 합동교리처 합동교리기획과 교리문헌
+                                </p>
+                            </div>
+                        </div>
+                        <h3 class="tap_news04">
+                            <a href="#" title="고시&middot;공고 탭펼치기" >고시&middot;공고</a>
+                            <strong class="icon_tail"></strong>
+                        </h3>
+                        <div class="box_desk hidden">
+                            <div class="box_news">
+                                <h4>제2차(2026~2030) 소음대책지역 소음 방지 및</h4>
+                                <p class="date">2025-11-26</p>
+                                <p class="summary">    
+                             ｢군용비행장･군사격장 소음 방지 및 피해 보상에 관한 법률｣ 제7조에 따른 ｢소음대책지역 소음 방지 및 소음피해 보상에
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="list_news blue">
+                        <ul>
+                            <li class="first"><h5><a href="#" title="해당 글로 페이지 이동">2025년 국방개혁 세미나 개최 안내</a></h5></li>
+                            <li class="last"><h5><a href="#" title="해당 글로 페이지 이동">[육군] '26년 장기 상비예비군(비상근예비군) 정기</a></h5></li>
+                        </ul>
+                        <ul class="hidden">
+                            <li class="first"><h5><a href="#" title="해당 글로 페이지 이동">2025년 국방연구개발 전력지원체계연구개발사업 주관연</a></h5></li>
+                            <li class="last"><h5><a href="#" title="해당 글로 페이지 이동">2025년 민군기술협력 전력지원체계개발사업 주관연구개</a></h5></li>
+                            
+                        </ul>
+                        <ul class="hidden">
+                            <li class="first"><h5><a href="#" title="해당 글로 페이지 이동">2025년도 후반기 국방부 주관 일반군무원 경력경쟁채</a></h5></li>
+                            <li class="last"><h5><a href="#" title="해당 글로 페이지 이동">[국방시설본부 전라제주시설단] 기간제근로자 채용 공고</a></h5></li>
+                            
+                        </ul>
+                         <ul class="hidden">
+                            <li class="first"><h5><a href="#" title="해당 글로 페이지 이동">국방부공고 제2025-384호(국방ㆍ군사시설사업계획 변</a></h5></li>
+                            <li class="last"><h5><a href="#" title="해당 글로 페이지 이동">(국방부 고시 제2025-41호) 「건축사법」에 따른</a></h5></li>
+                            
+                        </ul>
+                    </div>
+                </div>
+                <div class="popupImgs">
+                    <div class="imgs">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <img src="./img/popup_upload_11cac5e0_e930_43d2_8c57_c6d79a00fff4_00000041.jpg" alt="1">
+                                </a>
+                            </li>
+                            <li><a href="#"><img src="./img/popup_upload_11cac5e0_e930_43d2_8c57_c6d79a00fff4_00000086.jpg" alt="2"></a></li>
+                            <li><a href="#"><img src="./img/popup_upload_d91d37ae_518e_4ebc_a7de_d769309ed4ca_00000225.png" alt="3"></a></li>
+                            <li><a href="#"><img src="./img/popup_upload_9f5f7063_48cd_46e4_a0d9_d3b2311aa523_00001203.jpg" alt="4"></a></li>
+                        </ul>
+                    </div>
+                    <div class="popup_control_wrap">
+                        <h5>알림창</h5>
+                        <div class="controlBtn">
+                            <div class="prev"></div>
+                            <div class="stop"></div>
+                            <div class="next"></div>
+                            <div class="all"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>   
+        <section class="box_wrap_cardnews2">
+            <div class="inner">
+                <ul class="card_list">
+                    <li>
+                        <a href="#">
+                            <p class="p"><span class="orange_bg">카드뉴스</span></p>
+                            <figure ><img src="./img/t_I_12674771.jpg" alt="img1"></figure>
+                            <p class="card_title">건군 77주년 국군의날에 국민 여러분을</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <figure><img src="./img/t_I_12624101.jpg" alt="img1"></figure>
+                            <p class="card_title">함께 지키는 개인정보(개인정보 필수상직)</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                             <p class="p"><span class="orange_bg">국방영상</span></p>
+                            <figure><img src="./img/mqdefault.jpg" alt="img1"></figure>
+                            <p class="card_title">2025 군인요리대회 軍급식대전 </p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <figure><img src="./img/mqdefault(1).jpg" alt="img1"></figure>
+                            <p class="card_title">[수어버전]국군의 또 다른 힘, 군무원이</p>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="bn_wrap_banners">
+            <div class="inner">
+                <div class="bn_rolling02">
+                    <h4>주요정보 바로가기</h4>
+                    <div class="bn_controlBtn">
+                        <div class="prev swiper-button-prev-rolling">이전</div>
+                        <div class="stop">정지</div>
+                        <div class="next swiper-button-next-rolling">다음</div>
+                    </div>
+                    <div class="swiper RollingSwiper">
+                        <ul class="swiper-wrapper">
+                            <li class="swiper-slide"><a href="#"></a></li>
+                            <li class="swiper-slide"><a href="#"></a></li>
+                            <li class="swiper-slide"><a href="#"></a></li>
+                            <li class="swiper-slide"><a href="#"></a></li>
+                            <li class="swiper-slide"><a href="#"></a></li>
+                            <li class="swiper-slide"><a href="#"></a></li>
+                            <li class="swiper-slide"><a href="#"></a></li>
+                            <li class="swiper-slide"><a href="#"></a></li>
+                            <li class="swiper-slide"><a href="#"></a></li>
+                            <li class="swiper-slide"><a href="#"></a></li>
+                            <li class="swiper-slide"><a href="#"></a></li>
+                            <li class="swiper-slide"><a href="#"></a></li>
+                            <li class="swiper-slide"><a href="#"></a></li>
+                            <li class="swiper-slide"><a href="#"></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bn_imgWrap">
+                    <div class="box_one">
+                        <div class="box_sns">
+                            <ul class="sns">
+                                <li><a href="#">국방부 유튜브</a></li>
+                                <li><a href="#">국방부 인스타</a></li>
+                                <li><a href="#">국방부 페이스북</a></li>
+                                <li><a href="#">국방부 트위터</a></li>
+                                <li><a href="#">국방부 네이버블로그</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="box_two">
+                        <dl class="title">
+                            <dt>전화번호</dt>
+                            <dd>1577-9090 (유료)</dd>
+                        </dl>
+                        <dl class="last">
+                            <dt>팩스번호</dt>
+                            <dd>02-748-6895</dd>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="box_wrap_quick">
+            <div class="inner">
+                <ul class="quickMenu">
+                    <li>국방문화체험
+                        <span class="more"><img src="./img/btn_quick_korean3.png" alt="more"></span>
+                        <div class="quickmenuList">
+                            <ul>
+                                <li><a href="#" title="새창 열기">국방부 안보체험행사</a></li>
+                                <li><a href="#" title="새창 열기">계룡대 안보견학</a></li>
+                                <li><a href="#" title="새창 열기">해군 견학신천</a></li>
+                                <li><a href="#" title="새창 열기">해군 가상함정 체험관</a></li>
+                            </ul>
+                            <ul>
+                                <li><a href="#" title="새창 열기">해병대 캠프</a></li>
+                                <li><a href="#" title="새창 열기">공군 부대견학</a></li>
+                                <li><a href="#" title="새창 열기">전쟁기념관</a></li>
+                                <li><a href="#" title="새창 열기">전사자 유해발굴 <br>현장체험</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>입대정보/군 지원 안내
+                         <span class="more"><img src="./img/btn_quick_korean3.png" alt="more"></span>
+                        <div class="quickmenuList">
+                            <ul>
+                                <li><a href="#" title="새창 열기">병역이행 안내</a></li>
+                                <li><a href="#" title="새창 열기">복무제도</a></li>
+                                <li><a href="#" title="새창 열기">병역판정검사</a></li>
+                                <li><a href="#" title="새창 열기">입영 준비사항</a></li>
+                            </ul>
+                            <ul>
+                                <li><a href="#" title="새창 열기">육군모집</a></li>
+                                <li><a href="#" title="새창 열기">해군모집</a></li>
+                                <li><a href="#" title="새창 열기">공군모집</a></li>
+                                <li><a href="#" title="새창 열기">해병대모집</a></li>
+                                <li><a href="#" title="새창 열기">군무원모집</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>전역자지원
+                         <span class="more"><img src="./img/btn_quick_korean3.png" alt="more"></span>
+                        <div class="quickmenuList">
+                            <ul>
+                                <li><a href="#" title="새창 열기">국방전직교육원</a></li>
+                                <li><a href="#" title="새창 열기">육군 취업지원센터</a></li>
+                                <li><a href="#" title="새창 열기">해군 취업지원광장</a></li>
+                                <li><a href="#" title="새창 열기">공군 취업정보 광장</a></li>
+                                <li><a href="#" title="새창 열기">국가보훈부</a></li>
+                                <li><a href="#" title="새창 열기">제대군인지원센터</a></li>
+                            </ul>
+                            <ul>
+                                <li><a href="#" title="새창 열기">군전역일자/군번조회</a></li>
+                                <li><a href="#" title="새창 열기">국방증명서 발급시스템</a></li>
+                                <li><a href="#" title="새창 열기">동원/예비군 훈련</a></li>
+                                <li><a href="#" title="새창 열기">병적증명서 발급신청</a></li>
+                                <li><a href="#" title="새창 열기">군인연금/군인재해보상</a></li>
+                                <li><a href="#" title="새창 열기">제대군인 복지</a></li>
+                                <li><a href="#" title="새창 열기" class="redbold">59년퇴직급여신청</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>군인가족지원
+                         <span class="more"><img src="./img/btn_quick_korean3.png" alt="more"></span>
+                        <div class="quickmenuList">
+                            <ul>
+                                <li><a href="#" title="새창 열기">입대장병 편지쓰기</a></li>
+                                <li><a href="#" title="새창 열기">신병 부대배치</a></li>
+                                <li><a href="#" title="새창 열기">신병 사진찾기</a></li>
+                                <li><a href="#" title="새창 열기">호국장학재단</a></li>
+                                <li><a href="#" title="새창 열기">군인공제회</a></li>
+                                <li><a href="#" title="새창 열기">전사자 유해소재 제보</a></li>
+                            </ul>
+                            <ul>
+                                <li><a href="#" title="새창 열기">전사/순직자 유가족 <br>찾기</a></li>
+                                <li><a href="#" title="새창 열기">군가족 힐링캠프</a></li>
+
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="box_wrap_koba">
+            <div class="inner">
+                <div class="newsBox">
+                    <div class="newsBox_title">
+                        <h3><a href="#"><img src="./img/logo.svg" alt="newsLogo"></a></h3>
+                        <a href="#" class="newsMore">더보기 </a>
+                    </div>
+                    <div class="list_thumbs">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <figure><img src="./img/th_01.jpg" alt="img1"></figure>
+                                    <strong>국방장관, 주한미대사대리접견... 한미동맹 발전방향...</strong>
+                                    <span><i>2025.11.21</i><em>국방부</em></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <figure><img src="./img/th_02.jpg" alt="img2"></figure>
+                                    <strong>수도권 감염병전문병원 건립 등 예타 통과...대형 재...</strong>
+                                    <span><i>2025.11.27</i><em>기획재정부</em></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <figure><img src="./img/th_03.jpg" alt="img3"></figure>
+                                    <strong>보이스피싱 등 사기범최 수익 철저 환수&middot;추징... 피...</strong>
+                                    <span><i>2025.11.27</i><em>법무부</em></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <figure><img src="./img/th_04.jpg" alt="img4"></figure>
+                                    <strong>정부,스캠사기 등 동남아 온라인 조직범죄 첫 독자...</strong>
+                                    <span><i>2025.11.27</i><em>외교부</em></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bn_wrap_rolling03">
+            <div class="inner">
+                <div class="contolBtn">
+                    <div class="prev swiper-button-prev-rolling03">이전</div>
+                    <div class="stop">정지</div>
+                    <div class="next swiper-button-next-rolling03">다음</div>
+                    <div class="all">전체</div>
+                </div>
+                <div class="rolling_wrap swiper">
+                    <ul class="swiper-wrapper">
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner.png" alt="banner1"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner2.png" alt="banner2"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner3.png" alt="banner3"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner4.jpg" alt="banner4"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner5.jpg" alt="banner5"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner6.gif" alt="banner6"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner7.gif" alt="banner7"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner8.png" alt="banner8"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner9.png" alt="banner9"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner10.gif" alt="banner10"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner11.gif" alt="banner11"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner12.png" alt="banner12"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner13.jpg" alt="banner13"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner14.gif" alt="banner14"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner15.png" alt="banner15"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner16.gif" alt="banner16"></a></li>
+                        <li class="swiper-slide"><a href="#"><img src="./img/banner17.gif" alt="banner17"></a></li>
+                    </ul>
+                </div> 
+            </div>
+        </section>
+        <footer id="footer">
+            <div class="inner">
+                <div class="footer_top">
+                    <ul>
+                        <li><a href="#">개인정보처리방침</a></li>
+                        <li><a href="#">조직 및 직원안내</a></li>
+                        <li><a href="#">뷰어내려받기</a></li>
+                        <li><a href="#">저작권정책</a></li>
+                        <li><a href="#">오시는길</a></li>
+                        <li><a href="#">누리집개선제안</a></li>
+                        <li><a href="#">소식지신청</a></li>
+                        <li><a href="#">이용안내</a></li>
+                        <li><a href="#">정보연결(RSS)서비스</a></li>
+                    </ul>
+                    <div class="box_select">
+                        <label for="siteUrl">군 관련기관</label>
+                        <select name="siteUrl" id="siteUrl">
+                            <option value="">군 관련기관</option>
+                            <option value="http://www.jcs.mil.kr">합동참모본부</option>
+                            <option value="http://www.army.mil.kr">대한민국 육군</option>
+                            <option value="http://www.navy.mil.kr">대한민국 해군</option>
+                            <option value="https://rokaf.airforce.mil.kr">대한민국 공군</option>
+                            <option value="http://www.rokmc.mil.kr">대한민국 해병대</option>
+                            <option value="http://www.dema.mil.kr">국방홍보원</option>
+                        </select>
+                     <input type="button" value="▷" title="새창 열기" class="footer_select_go" onclick="if($('#siteUrl').val() !='') {   window.open($('#siteUrl').val(),'');}">
+                    </div>
+                </div>
+                <div class="footer_bottom">
+                    <div class="footer_info">
+                        <address>[04383] 서울특별시 용산구 이태원로 22</address>
+                        <span>국방민원콜센터 1577-9090 (월~금 09:00~18:00 공휴일 제외, 유료) / 팩스 02)748-6895</span>
+                        <span>정부민원안내콜센터 국번없이 110(무료)</span>
+                        <i>이 누리집에 쓰인 전자우편 주소가 자동 수집되는것을 거부하며, 이를 위반하면 정보통신망법에 의해 처벌됨을 유념하시기 바랍니다.</i>
+                    </div>
+                    <div class="box_mark">
+                        <a href="#"><img src="./img/icon_open.jpg" alt="open"></a>
+                    </div>
+                </div>
+                <button class="top">Top</button>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
